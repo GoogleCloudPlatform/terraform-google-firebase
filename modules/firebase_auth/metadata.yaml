@@ -187,4 +187,4 @@ spec:
       - serviceusage.googleapis.com
     providerVersions:
       - source: hashicorp/google-beta
-        version: ">= 6.13.0"
+        version: ">= 6.13.0, < 9"
