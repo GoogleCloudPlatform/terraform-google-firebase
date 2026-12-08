@@ -139,9 +139,9 @@ spec:
       - serviceusage.googleapis.com
     providerVersions:
       - source: hashicorp/google
-        version: ">= 5.0, < 8.0"
+        version: ">= 5.0, < 9"
       - source: hashicorp/google-beta
-        version: ">= 5.0, < 8.0"
+        version: ">= 5.0, < 9"
       - source: hashicorp/random
         version: ">= 3.0"
       - source: hashicorp/time

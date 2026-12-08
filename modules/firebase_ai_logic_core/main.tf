@@ -94,6 +94,8 @@ resource "google_firebase_ai_logic_config" "default" {
     ignore_changes = [
       # The API returns an empty block by default, causing a persistent diff
       traffic_filter,
+      # The API does not return api_key on read, causing a persistent diff in TPG v8
+      generative_language_config,
     ]
   }
 }
