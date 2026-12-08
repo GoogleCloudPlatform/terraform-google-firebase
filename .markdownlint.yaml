@@ -18,12 +18,6 @@
 # Default state for all rules
 default: true
 
-# Exclude node_modules or similar generic dirs
-ignores:
-  - "node_modules"
-  - ".terraform"
-  - "**/.terraform/**"
-
 # MD013/line-length - Line length
 MD013: false
 
